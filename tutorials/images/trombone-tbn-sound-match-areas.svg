@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 205" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="205" rx="14" fill="#fff"/>
+<path d="M110 110 H590" stroke="#b8860b" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path d="M110 80 A48 30 0 0 1 110 140 Z" fill="#1a9e5c" fill-opacity="0.25" stroke="#1a9e5c" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M110 84 V136" stroke="#555" stroke-width="7" stroke-linecap="round"/>
+<circle cx="110" cy="45" r="20" fill="#1a9e5c"/>
+<text x="110" y="53" font-size="23" font-weight="bold" fill="#fff">1</text>
+<text x="110" y="180" font-size="22" font-weight="bold" fill="#333">B♭3</text>
+<path d="M110 110 H142 M132 101 L142 110 L132 119" fill="none" stroke="#146c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="232" cy="110" rx="48" ry="30" fill="#1a9e5c" fill-opacity="0.25" stroke="#1a9e5c" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="232" cy="45" r="20" fill="#1a9e5c"/>
+<text x="232" y="53" font-size="23" font-weight="bold" fill="#fff">2</text>
+<text x="232" y="180" font-size="22" font-weight="bold" fill="#333">A3</text>
+<path d="M200 110 H264 M210 101 L200 110 L210 119 M254 101 L264 110 L254 119" fill="none" stroke="#146c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="361" cy="110" rx="48" ry="30" fill="#1a9e5c" fill-opacity="0.25" stroke="#1a9e5c" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="361" cy="45" r="20" fill="#1a9e5c"/>
+<text x="361" y="53" font-size="23" font-weight="bold" fill="#fff">3</text>
+<text x="361" y="180" font-size="22" font-weight="bold" fill="#333">A♭3</text>
+<path d="M329 110 H393 M339 101 L329 110 L339 119 M383 101 L393 110 L383 119" fill="none" stroke="#146c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="498" cy="110" rx="48" ry="30" fill="#1a9e5c" fill-opacity="0.25" stroke="#1a9e5c" stroke-width="2" stroke-dasharray="5 5"/>
+<circle cx="498" cy="45" r="20" fill="#1a9e5c"/>
+<text x="498" y="53" font-size="23" font-weight="bold" fill="#fff">4</text>
+<text x="498" y="180" font-size="22" font-weight="bold" fill="#333">G3</text>
+<path d="M466 110 H530 M476 101 L466 110 L476 119 M520 101 L530 110 L520 119" fill="none" stroke="#146c40" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="300" rx="14" fill="#fff"/>
+<!-- seen from the front of the tube: head joint to the left, foot to the right -->
+<rect x="30" y="130" width="580" height="44" rx="10" fill="#d9dde2" stroke="#666" stroke-width="2"/>
+<g fill="#aab1b9" stroke="#666" stroke-width="2"><ellipse cx="190" cy="132" rx="30" ry="9"/><ellipse cx="290" cy="132" rx="30" ry="9"/><ellipse cx="390" cy="132" rx="30" ry="9"/><ellipse cx="490" cy="132" rx="22" ry="8"/></g>
+<!-- thumb behind the tube, between the F and E fingers -->
+<path d="M222 270 Q222 210 228 164 Q240 148 254 164 Q264 210 268 270" fill="#f0c6a0" stroke="#a9714b" stroke-width="2" stroke-dasharray="7 5"/>
+<!-- curved fingers, pads on the keys -->
+<g fill="none" stroke-linecap="round">
+<g stroke="#a9714b" stroke-width="30"><path d="M128 62 Q190 46 190 112"/><path d="M228 46 Q290 30 290 112"/><path d="M328 46 Q390 30 390 112"/><path d="M448 74 Q492 58 490 114" /></g>
+<g stroke="#f0c6a0" stroke-width="26"><path d="M128 62 Q190 46 190 112"/><path d="M228 46 Q290 30 290 112"/><path d="M328 46 Q390 30 390 112"/><path d="M448 74 Q492 58 490 114"/></g>
+</g>
+<g fill="#1a9e5c"><circle cx="190" cy="200" r="16"/><circle cx="290" cy="200" r="16"/><circle cx="390" cy="200" r="16"/><circle cx="490" cy="200" r="16"/><circle cx="245" cy="252" r="16"/></g>
+<g font-size="19" font-weight="bold" fill="#fff"><text x="190" y="207">1</text><text x="290" y="207">2</text><text x="390" y="207">3</text><text x="490" y="207">4</text><text x="245" y="259">5</text></g>
+</svg>

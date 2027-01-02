@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="300" rx="14" fill="#fff"/>
+<!-- mouthpiece, tip to the left -->
+<path d="M180 148 C250 118 330 98 420 94 L580 94 L580 166 L180 152 Z" fill="#333"/>
+<!-- reed, flat against the mouthpiece; they part near x=300 -->
+<path d="M181 160 C230 161 265 159 300 156 L520 164 L520 178 L300 170 C255 169 215 166 181 163 Z" fill="#d9a441"/>
+<!-- upper tooth -->
+<path d="M268 56 L312 56 L300 108 Q292 118 286 108 Z" fill="#f4f1e8" stroke="#777" stroke-width="3"/>
+<!-- lower lip over lower tooth -->
+<g transform="translate(0 -4)">
+<path d="M278 236 L300 196 Q308 188 314 196 L322 236 Z" fill="#f4f1e8" stroke="#777" stroke-width="3"/>
+<path d="M250 236 C250 190 275 172 302 174 C335 176 352 200 345 236 C340 218 332 202 318 198 C312 184 298 184 292 198 C276 204 266 218 262 236 Z" fill="#d9707a"/>
+</g>
+<g stroke="#999" stroke-width="2" fill="none">
+<path d="M248 62 H270"/>
+<path d="M468 60 V94"/>
+<path d="M470 210 V174"/>
+<path d="M214 214 L254 208"/>
+<path d="M386 230 L320 226"/>
+</g>
+<g fill="#1a9e5c">
+<circle cx="230" cy="62" r="17"/><circle cx="468" cy="43" r="17"/><circle cx="470" cy="227" r="17"/><circle cx="197" cy="217" r="17"/><circle cx="403" cy="231" r="17"/>
+</g>
+<g font-size="20" font-weight="bold" fill="#fff">
+<text x="230" y="69">1</text><text x="468" y="50">2</text><text x="470" y="234">3</text><text x="197" y="224">4</text><text x="403" y="238">5</text>
+</g>
+</svg>

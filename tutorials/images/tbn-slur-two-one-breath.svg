@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" width="360" height="200">
+  <rect width="360" height="200" fill="#ffffff"/>
+  <!-- one unbroken breath: low, high, low -->
+  <path d="M30 75 H115 C140 75 140 35 165 35 H215 C240 35 240 75 265 75 H330" fill="none" stroke="#1d6fb8" stroke-width="12" stroke-linecap="round"/>
+  <g fill="#222222" font-family="sans-serif" font-size="18" text-anchor="middle">
+    <text x="70" y="105">1</text>
+    <text x="190" y="105">1</text>
+    <text x="300" y="105">1</text>
+  </g>
+  <line x1="20" y1="120" x2="340" y2="120" stroke="#cccccc" stroke-width="1"/>
+  <!-- the air stops between the notes -->
+  <g stroke="#999999" stroke-width="12" stroke-linecap="round">
+    <line x1="30" y1="175" x2="115" y2="175"/>
+    <line x1="160" y1="145" x2="220" y2="145"/>
+    <line x1="265" y1="175" x2="330" y2="175"/>
+  </g>
+  <g stroke="#c0392b" stroke-width="4" stroke-linecap="round">
+    <path d="M129 151 l18 18 M147 151 l-18 18"/>
+    <path d="M233 151 l18 18 M251 151 l-18 18"/>
+  </g>
+</svg>

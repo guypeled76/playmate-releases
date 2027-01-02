@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" font-family="sans-serif" text-anchor="middle">
+<defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2b7bd1"/></marker></defs>
+<rect width="640" height="260" rx="14" fill="#fff"/>
+<g id="mouth">
+<path d="M40 112 Q70 108 84 118 L96 118 Q100 80 150 72 Q230 66 276 100" fill="none" stroke="#555" stroke-width="6" stroke-linecap="round"/>
+<path d="M40 176 Q70 182 84 170 L98 172 Q110 222 180 224 Q250 224 276 200" fill="none" stroke="#555" stroke-width="6" stroke-linecap="round"/>
+<path d="M88 112 L108 112 L100 142 Z" fill="#fff" stroke="#555" stroke-width="4" stroke-linejoin="round"/>
+<path d="M90 180 L108 180 L98 155 Z" fill="#fff" stroke="#555" stroke-width="4" stroke-linejoin="round"/>
+</g>
+<use href="#mouth" x="320"/>
+<path d="M107 112 Q120 94 144 108 Q190 118 236 142 Q270 164 272 205 Q200 214 150 190 Q132 172 130 140 Q118 122 107 112 Z" fill="#e58a8a" stroke="#b85a5a" stroke-width="3" stroke-linejoin="round"/>
+<path d="M432 180 Q445 166 480 162 Q530 148 565 156 Q592 174 592 205 Q530 218 470 204 Q444 194 432 180 Z" fill="#e58a8a" stroke="#b85a5a" stroke-width="3" stroke-linejoin="round"/>
+<g stroke="#2b7bd1" stroke-width="6" fill="none" stroke-linecap="round">
+<path d="M262 126 Q220 100 170 95" marker-end="url(#a)"/>
+<path d="M590 134 Q520 128 470 140 Q440 146 345 147" marker-end="url(#a)"/>
+</g>
+<g font-size="24" font-weight="bold" fill="#333"><text x="160" y="38">1</text><text x="480" y="38">2</text></g>
+</svg>

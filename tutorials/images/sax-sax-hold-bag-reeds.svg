@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="300" rx="14" fill="#fff"/>
+<g stroke="#8a6420" stroke-width="3" fill="#e3b866" stroke-linejoin="round">
+<!-- 1 whole -->
+<path d="M86 236 V66 Q86 40 120 38 Q154 40 154 66 V236 Z"/>
+<!-- 2 chipped -->
+<path d="M286 236 V66 Q286 44 310 39 L320 62 L332 40 Q354 46 354 66 V236 Z"/>
+<!-- 3 cracked -->
+<path d="M486 236 V66 Q486 40 520 38 Q554 40 554 66 V236 Z"/>
+</g>
+<g stroke="#8a6420" stroke-width="2" fill="none">
+<path d="M90 150 Q120 118 150 150"/><path d="M290 150 Q320 118 350 150"/><path d="M490 150 Q520 118 550 150"/>
+</g>
+<path d="M522 38 L516 60 L524 78 L517 112" stroke="#333" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<g fill="none" stroke="#c0392b" stroke-width="3">
+<circle cx="320" cy="48" r="28"/><ellipse cx="520" cy="72" rx="22" ry="48"/>
+</g>
+<circle cx="120" cy="270" r="17" fill="#1a9e5c"/><circle cx="320" cy="270" r="17" fill="#c0392b"/><circle cx="520" cy="270" r="17" fill="#c0392b"/>
+<g font-size="20" font-weight="bold" fill="#fff"><text x="120" y="277">1</text><text x="320" y="277">2</text><text x="520" y="277">3</text></g>
+</svg>

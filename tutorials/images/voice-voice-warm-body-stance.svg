@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 360" width="300" height="360">
+  <rect width="300" height="360" fill="#ffffff"/>
+  <!-- a singer from the side, facing right -->
+  <g fill="none" stroke="#222222" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="150" cy="62" r="26"/>
+    <path d="M175 60 l9 7 l-10 3"/>
+    <path d="M142 87 C132 120 133 155 143 195"/>
+    <path d="M158 88 C182 110 184 145 165 195"/>
+    <path d="M143 195 H165"/>
+    <path d="M148 110 L150 160 L155 205"/>
+    <path d="M154 195 C159 235 159 250 155 265 L152 330 H183"/>
+  </g>
+  <!-- the string from the top of the head -->
+  <path d="M150 36 V8" stroke="#1d6fb8" stroke-width="3" stroke-dasharray="5 5" fill="none"/>
+  <!-- the low breath widens to the back and the front -->
+  <g fill="none" stroke="#1d6fb8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M129 165 H105 M113 157 L105 165 L113 173"/>
+    <path d="M181 165 H205 M197 157 L205 165 L197 173"/>
+  </g>
+  <line x1="60" y1="336" x2="240" y2="336" stroke="#cccccc" stroke-width="3"/>
+  <g fill="#1d6fb8" font-family="sans-serif" font-size="20" font-weight="bold" text-anchor="middle">
+    <text x="172" y="22">1</text>
+    <text x="112" y="127">2</text>
+    <text x="88" y="172">3</text>
+    <text x="185" y="269">4</text>
+    <text x="207" y="325">5</text>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="512" rx="14" fill="#fff"/>
+<g transform="translate(0 0)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+<path d="M190 98 H90 A28 28 0 0 1 90 42 H200" stroke="#b8860b"/>
+<path d="M150 130 H330 A16 16 0 0 0 330 98 H190" stroke="#b8860b"/>
+<path d="M173 98 V130" stroke="#555"/>
+<path d="M150 130 H128 M128 118 V142" stroke="#777"/>
+</g>
+<path d="M195 38 Q245 36 272 8 L272 76 Q245 48 195 46 Z" fill="#b8860b"/>
+</g>
+<circle cx="525" cy="114" r="20" fill="#1a9e5c"/>
+<text x="525" y="122" font-size="23" font-weight="bold" fill="#fff">1</text>
+<text x="590" y="122" font-size="22" font-weight="bold" fill="#333">B♭3</text>
+<g transform="translate(0 170)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+<path d="M190 98 H90 A28 28 0 0 1 90 42 H200" stroke="#b8860b"/>
+<path d="M150 130 H373 A16 16 0 0 0 373 98 H190" stroke="#b8860b"/>
+<path d="M216 98 V130" stroke="#555"/>
+<path d="M150 130 H128 M128 118 V142" stroke="#777"/>
+</g>
+<path d="M195 38 Q245 36 272 8 L272 76 Q245 48 195 46 Z" fill="#b8860b"/>
+</g>
+<circle cx="525" cy="284" r="20" fill="#1a9e5c"/>
+<text x="525" y="292" font-size="23" font-weight="bold" fill="#fff">2</text>
+<text x="590" y="292" font-size="22" font-weight="bold" fill="#333">A3</text>
+<g transform="translate(0 340)">
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="7">
+<path d="M190 98 H90 A28 28 0 0 1 90 42 H200" stroke="#b8860b"/>
+<path d="M150 130 H467 A16 16 0 0 0 467 98 H190" stroke="#b8860b"/>
+<path d="M310 98 V130" stroke="#555"/>
+<path d="M150 130 H128 M128 118 V142" stroke="#777"/>
+</g>
+<path d="M195 38 Q245 36 272 8 L272 76 Q245 48 195 46 Z" fill="#b8860b"/>
+</g>
+<circle cx="525" cy="454" r="20" fill="#1a9e5c"/>
+<text x="525" y="462" font-size="23" font-weight="bold" fill="#fff">4</text>
+<text x="590" y="448" font-size="22" font-weight="bold" fill="#333">G3</text>
+<text x="590" y="476" font-size="22" font-weight="bold" fill="#333">D3</text>
+<path d="M346 90 V500" stroke="#999" stroke-width="2" stroke-dasharray="5 6" fill="none"/>
+</svg>

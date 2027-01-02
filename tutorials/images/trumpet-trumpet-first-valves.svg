@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="240" rx="14" fill="#fff"/>
+<g fill="none" stroke="#b8860b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M70 100 H470"/>
+<path d="M230 100 V132 H170 A20 20 0 0 0 170 172 H450 A36 36 0 0 0 450 100"/></g>
+<path d="M466 96 Q540 94 580 56 L580 144 Q540 106 466 104 Z" fill="#b8860b"/>
+<path d="M46 86 L72 96 V104 L46 114 Z" fill="#777"/>
+<g fill="#f3e3b3" stroke="#b8860b" stroke-width="4">
+<rect x="258" y="82" width="32" height="112" rx="6"/><rect x="304" y="82" width="32" height="112" rx="6"/><rect x="350" y="82" width="32" height="112" rx="6"/></g>
+<g stroke="#777" stroke-width="6"><path d="M274 82 V62 M320 82 V62 M366 82 V62"/></g>
+<g stroke="#777" stroke-width="8" stroke-linecap="round"><path d="M262 60 H286 M308 60 H332 M354 60 H378"/></g>
+<g fill="#1a9e5c"><circle cx="274" cy="30" r="17"/><circle cx="320" cy="30" r="17"/><circle cx="366" cy="30" r="17"/></g>
+<g font-size="20" font-weight="bold" fill="#fff"><text x="274" y="37">1</text><text x="320" y="37">2</text><text x="366" y="37">3</text></g>
+</svg>

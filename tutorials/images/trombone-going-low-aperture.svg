@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 270" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="270" rx="14" fill="#fff"/>
+<circle cx="180" cy="120" r="88" fill="none" stroke="#999" stroke-width="12"/>
+<path d="M110 120 Q150 74 180 90 Q210 74 250 120 Q180 184 110 120 Z" fill="#d9808a"/>
+<ellipse cx="180" cy="120" rx="30" ry="7" fill="#4a1f26"/>
+<text x="180" y="250" font-size="26" font-weight="bold" fill="#333">B♭3</text>
+<circle cx="460" cy="120" r="88" fill="none" stroke="#999" stroke-width="12"/>
+<path d="M390 120 Q430 74 460 90 Q490 74 530 120 Q460 184 390 120 Z" fill="#d9808a"/>
+<ellipse cx="460" cy="120" rx="46" ry="16" fill="#4a1f26"/>
+<text x="460" y="250" font-size="26" font-weight="bold" fill="#333">D3</text>
+</svg>

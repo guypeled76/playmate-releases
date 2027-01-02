@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 240" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="240" rx="14" fill="#fff"/>
+<!-- the slur -->
+<path d="M110 66 Q320 6 530 66" fill="none" stroke="#333" stroke-width="4"/>
+<!-- three notes, the middle one higher -->
+<g fill="#333"><rect x="90" y="110" width="150" height="22" rx="6"/><rect x="245" y="80" width="150" height="22" rx="6"/><rect x="400" y="110" width="150" height="22" rx="6"/></g>
+<!-- one tongue stroke -->
+<path d="M70 108 L88 121 L70 134 Z" fill="#d9776a" stroke="#a5483c" stroke-width="2"/>
+<!-- one air stream -->
+<path d="M90 172 H528" stroke="#7fb5e6" stroke-width="14" fill="none"/>
+<path d="M524 156 L556 172 L524 188 Z" fill="#7fb5e6"/>
+<g fill="#1a9e5c"><circle cx="50" cy="121" r="16"/><circle cx="50" cy="172" r="16"/><circle cx="320" cy="132" r="16"/></g>
+<g font-size="19" font-weight="bold" fill="#fff"><text x="50" y="128">1</text><text x="50" y="179">2</text><text x="320" y="139">3</text></g>
+</svg>

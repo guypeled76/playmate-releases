@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="300" rx="14" fill="#fff"/>
+<!-- 1: corners in, cheeks flat -->
+<path d="M90 40 C90 180 125 240 170 240 C215 240 250 180 250 40" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="170" cy="150" rx="34" ry="20" fill="#d9707a"/>
+<circle cx="170" cy="150" r="12" fill="#333"/>
+<g stroke="#1a9e5c" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M102 150 H126 M116 140 L126 150 L116 160"/>
+<path d="M238 150 H214 M224 140 L214 150 L224 160"/>
+</g>
+<!-- 2: puffed cheeks -->
+<path d="M390 40 C390 80 356 110 360 150 C364 195 410 240 470 240 C530 240 576 195 580 150 C584 110 550 80 550 40" fill="none" stroke="#555" stroke-width="5" stroke-linecap="round"/>
+<ellipse cx="470" cy="150" rx="48" ry="12" fill="#d9707a"/>
+<circle cx="470" cy="150" r="12" fill="#333"/>
+<g stroke="#c0392b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M414 185 H388 M398 175 L388 185 L398 195"/>
+<path d="M526 185 H552 M542 175 L552 185 L542 195"/>
+</g>
+<circle cx="170" cy="272" r="17" fill="#1a9e5c"/><circle cx="470" cy="272" r="17" fill="#c0392b"/>
+<g font-size="20" font-weight="bold" fill="#fff"><text x="170" y="279">1</text><text x="470" y="279">2</text></g>
+</svg>

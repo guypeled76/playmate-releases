@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 250" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="250" rx="14" fill="#fff"/>
+<g fill="none" stroke="#b8860b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M190 118 H90 A28 28 0 0 1 90 62 H200"/>
+<path d="M150 150 H330 A16 16 0 0 0 330 118 H190"/></g>
+<path d="M195 58 Q245 56 272 28 L272 96 Q245 68 195 66 Z" fill="#b8860b"/>
+<path d="M173 118 V150" stroke="#555" stroke-width="7" fill="none"/>
+<path d="M150 150 H128 M128 138 V162" stroke="#777" stroke-width="7" fill="none" stroke-linecap="round"/>
+<path d="M346 108 V162" stroke="#1a9e5c" stroke-width="4" stroke-dasharray="none"/>
+<circle cx="346" cy="196" r="17" fill="#1a9e5c" stroke="#1a9e5c" stroke-width="2"/>
+<text x="346" y="203" font-size="20" font-weight="bold" fill="#fff">1</text>
+<path d="M389 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="389" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="389" y="203" font-size="20" font-weight="bold" fill="#666">2</text>
+<path d="M432 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="432" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="432" y="203" font-size="20" font-weight="bold" fill="#666">3</text>
+<path d="M475 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="475" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="475" y="203" font-size="20" font-weight="bold" fill="#666">4</text>
+<path d="M518 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="518" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="518" y="203" font-size="20" font-weight="bold" fill="#666">5</text>
+<path d="M561 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="561" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="561" y="203" font-size="20" font-weight="bold" fill="#666">6</text>
+<path d="M604 108 V162" stroke="#999" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="604" cy="196" r="17" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="604" y="203" font-size="20" font-weight="bold" fill="#666">7</text>
+</svg>

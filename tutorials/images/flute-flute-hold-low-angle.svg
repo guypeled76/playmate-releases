@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 320" font-family="sans-serif" text-anchor="middle">
+<rect width="640" height="320" rx="14" fill="#fff"/>
+<!-- head joint cut across: a tube with the hole on top, lips on the left -->
+<circle cx="370" cy="210" r="80" fill="none" stroke="#aab1b9" stroke-width="18"/>
+<path d="M340 132 H410" stroke="#fff" stroke-width="30" fill="none"/>
+<path d="M336 126 V146 M412 122 V146" stroke="#666" stroke-width="6" fill="none"/>
+<!-- lower lip over the near edge, upper lip above -->
+<path d="M180 128 Q250 110 342 122 Q356 134 340 142 Q270 160 190 168 Z" transform="translate(0 6)" fill="#d9776a" stroke="#a5483c" stroke-width="2"/>
+<path d="M180 62 Q250 70 312 92 Q318 106 300 108 Q240 108 180 112 Z" fill="#d9776a" stroke="#a5483c" stroke-width="2"/>
+<!-- 1: low notes, into the hole -->
+<path d="M314 108 L391 144" stroke="#1a9e5c" stroke-width="6" fill="none"/>
+<path d="M405 150 L382 150 L391 131 Z" fill="#1a9e5c"/>
+<!-- 2: high notes, higher up -->
+<path d="M314 106 L425 106" stroke="#2f6fbd" stroke-width="6" stroke-dasharray="12 7" fill="none"/>
+<path d="M444 106 L421 95 L421 117 Z" fill="#2f6fbd"/>
+<circle cx="452" cy="154" r="17" fill="#1a9e5c"/><circle cx="476" cy="106" r="17" fill="#2f6fbd"/>
+<g font-size="20" font-weight="bold" fill="#fff"><text x="452" y="161">1</text><text x="476" y="113">2</text></g>
+</svg>
